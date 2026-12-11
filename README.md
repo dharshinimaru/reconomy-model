@@ -6,10 +6,12 @@ Dharshini Maru and Dharveen Suntheresen.
 | File | What it is |
 | --- | --- |
 | `tool_model.py` | Daily service-level model (paper Sections 4-8): integer program, balanced and shared-floor models, Poisson check, simulation, backtest. Reproduces Tables 4-8 and 10 and Figures 1-2. |
-| `inventory_optimizer.py` | Request-level model with waitlist data (paper Section 9 and Appendix F). |
+| `inventory_optimizer.py` | Request-level model with waitlist data (paper Section 9). |
 | `Inventory_optimizer_user_manual.pdf` | User manual for `inventory_optimizer.py`. |
 | `queries.sql` | BigQuery queries A1-A9 used in the paper. |
-| `transcripts/` | Transcripts of our conversations with AI tools. |
+| `request_level_plans.md` | Monthly stock plans from the request-level model at the 95% goal (paper Section 9). |
+| `draft_feedback_response.md` | Each comment on our first draft and where the final paper addresses it, plus sample rows of the usage view. |
+| `transcripts/` | Transcripts of our conversations with AI tools (see the AI use statement in the paper). |
 
 ## Run the daily model
 
